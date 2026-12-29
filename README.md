@@ -4,6 +4,8 @@ HyperC, 29 December 2026
 
 **[Read the paper (PDF, 16 pages)](Kintsugi-7-Technical-Report.pdf)**
 
+**The model is open:** [code](https://github.com/hyperc-ai/kintsugi-7) and [weights](https://huggingface.co/hyperc/kintsugi-7), under Apache 2.0.
+
 Kintsugi 7 is a pretrained model for one business decision: which of today's offers to order, and how much of each, when the record of past deals is incomplete and partly wrong. It reads a business's history together with today's menu of offers and returns order sizes. It is not trained or tuned on that business.
 
 ## Main results
@@ -27,7 +29,7 @@ Three tests on 1,980 new simulated markets, of kinds that were not in the traini
 - On kinds of market that the training does not cover, wider training and a larger model have not helped so far. The paper does not claim a scaling law.
 - The results are not a forecast of what a business will earn, and they are not financial advice.
 
-The paper describes the problem, the inputs and outputs, the tests, the results and the limitations. It gives no details of the architecture or the training.
+The paper describes the problem, the inputs and outputs, the tests, the results and the limitations. It gives no details of the architecture or the training. The architecture can be read in the [code of the model](https://github.com/hyperc-ai/kintsugi-7).
 
 ## Citation
 
